@@ -88,7 +88,7 @@ def get_poutine_results(target: str) -> ScanResult | None:
         severity = rule['level']
 
         meta = finding['meta']
-        line = meta['line']
+        line = meta.get('line', 0)
         file = meta['path']
         
         results_request.findings.append(
