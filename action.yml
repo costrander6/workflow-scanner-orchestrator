@@ -98,7 +98,7 @@ runs:
       run: |
         sudo apt-get update
         sudo apt-get install -y libev4 libpcre3
-        python3 -m pip install semgrep
+        python3 -m pip install semgrep==1.165.0
         semgrep scan ${{ inputs.target }} --json-output=semgrep-out.json
       shell: bash
 
